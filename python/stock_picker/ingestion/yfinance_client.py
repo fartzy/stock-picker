@@ -22,6 +22,7 @@ from yfinance.data import YfData
 
 from stock_picker.log import get_logger
 from stock_picker.ingestion.history_policy import PRICE_HISTORY_PERIOD
+from stock_picker.ingestion.session import US_EASTERN, cash_session_window
 from stock_picker.parallel import BUCKET_SIZE, WORKERS, run_buckets
 
 # Yahoo's v7 quote URL is a comma-separated list; 200 names is the same
@@ -384,14 +385,32 @@ def fetch_yahoo_quotes(
 
     Snapshot Open at 8:31 CT is often yesterday's Open with today's
     timestamp (WRBY $23.18). 1-minute RTH is the cash print. Snapshot is
-    leftover after that, then daily. Copied yesterday Open is always
+    leftover after that, then daily. After the exchange closes, prefer
+    the daily close over a minute bar that may omit the closing auction.
+    Copied yesterday Open is always
     dropped -- YahooQuoteProvider does not pass prior_opens in.
     """
     if prior_opens is None:
         prior_opens = prior_session_opens(tickers, as_of)
-    quotes = quotes_from_intraday(
-        _download_in_chunks(tickers, period="5d", interval="1m", chunk_size=INTRADAY_FALLBACK_BATCH_SIZE),
-        as_of=as_of,
+    now = datetime.now(US_EASTERN)
+    window = cash_session_window(now)
+    # Minute bars may omit the closing auction. Once the exchange has
+    # closed (including half days), prefer the dated daily bar's close.
+    completed = as_of == now.date() and (window is None or now >= window.close_at)
+    quotes = {}
+    if completed:
+        quotes = quotes_from_history(
+            _download_in_chunks(tickers, period="5d", interval="1d", chunk_size=QUOTE_BATCH_SIZE),
+            as_of=as_of,
+        )
+    missing = _missing(tickers, quotes)
+    if not missing:
+        return drop_copied_prior_opens(quotes, prior_opens)
+    quotes.update(
+        quotes_from_intraday(
+            _download_in_chunks(missing, period="5d", interval="1m", chunk_size=INTRADAY_FALLBACK_BATCH_SIZE),
+            as_of=as_of,
+        )
     )
     missing = _missing(tickers, quotes)
     if missing:

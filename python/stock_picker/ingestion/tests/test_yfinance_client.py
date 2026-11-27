@@ -7,10 +7,61 @@ import pandas as pd
 from stock_picker.ingestion.yfinance_client import (
     download_price_history,
     fetch_quotes,
+    fetch_yahoo_quotes,
     quotes_from_history,
     quotes_from_intraday,
     quotes_from_snapshot,
 )
+
+
+def _quotes_at(clock, daily_available=True):
+    """Different minute and auction closes expose stale Last precedence."""
+    daily = pd.DataFrame(
+        {"Open": [15.0, 15.1], "Close": [15.05, 15.38]},
+        index=pd.to_datetime(["2026-11-25", clock.date().isoformat()]),
+    )
+    minutes = pd.DataFrame(
+        {"Open": [15.0, 15.1], "Close": [15.05, 15.13]},
+        index=pd.DatetimeIndex([
+            datetime(2026, 11, 25, 15, 59, tzinfo=clock.tzinfo),
+            clock.replace(hour=9, minute=30),
+        ]),
+    )
+
+    def download(tickers, *, interval, **kwargs):
+        if interval == "1d":
+            return {"CSQR": daily} if daily_available else {}
+        return {"CSQR": minutes}
+
+    with (
+        patch("stock_picker.ingestion.yfinance_client.datetime") as frozen,
+        patch("stock_picker.ingestion.yfinance_client._download_in_chunks", side_effect=download) as fetch,
+    ):
+        frozen.now.return_value = clock
+        result = fetch_yahoo_quotes(["CSQR"], as_of=clock.date(), prior_opens={})
+    return result, [call.kwargs["interval"] for call in fetch.call_args_list]
+
+
+def test_yahoo_prefers_daily_close_after_regular_and_early_bells():
+    for day, hour in [("2026-11-27", 13), ("2026-11-30", 16)]:
+        clock = datetime.fromisoformat(day).replace(hour=hour, tzinfo=ZoneInfo("America/New_York"))
+        result, intervals = _quotes_at(clock)
+        assert result["CSQR"]["last"] == 15.38
+        assert intervals == ["1d"]
+
+
+def test_yahoo_keeps_minute_quotes_during_session():
+    clock = datetime(2026, 11, 27, 12, 0, tzinfo=ZoneInfo("America/New_York"))
+    result, intervals = _quotes_at(clock)
+    assert result["CSQR"]["last"] == 15.13
+    assert intervals == ["1m"]
+
+
+def test_yahoo_falls_back_when_daily_close_is_unavailable():
+    clock = datetime(2026, 11, 27, 14, 0, tzinfo=ZoneInfo("America/New_York"))
+    result, intervals = _quotes_at(clock, daily_available=False)
+    assert result["CSQR"]["last"] == 15.13
+    assert intervals == ["1d", "1m"]
 
 
 def test_download_price_history_splits_by_ticker():
