@@ -1,0 +1,33 @@
+{
+  "contract": {
+    "execution_fingerprint": "da7f49ffe7ac8e74363ba177cff10a81e390950aabafa8216c12ae5fa1b3c989",
+    "manifest_hash": "200aba791fb39bb6905f2e9ba95a3187543b660fa62a395bdc3e3ce1b391be80",
+    "feature_version": 1,
+    "price_basis": "price_store_ohlcv_as_stored"
+  },
+  "counts": {
+    "cached": 0,
+    "ok": 479926,
+    "invalid_forecast": 6903,
+    "missing_context": 17171,
+    "worker_error": 0,
+    "invalid_request": 0
+  },
+  "stopped_at_limit": false,
+  "seconds": 13068.16,
+  "coverage": {
+    "expected": 504000,
+    "completed": 504000,
+    "statuses": {
+      "ok": 479926,
+      "invalid_forecast": 6903,
+      "missing_context": 17171
+    },
+    "ready": true,
+    "populated_sessions": 252,
+    "start": "2025-11-12",
+    "end": "2026-11-12",
+    "tickers": 2000,
+    "sessions": 252
+  }
+}
