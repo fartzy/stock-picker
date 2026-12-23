@@ -1,6 +1,7 @@
 import type { BenchmarkReturnsResponse, OvernightActualRow, PaperBookDay, PaperBookResponse, PaperListStats, PaperPickRow } from "./api";
 
 export const DEFAULT_TRADE_SIZE = 10_000;
+export const DEFAULT_TOP_PICKS = 5;
 export const TRADE_SIZE_RANGE = { min: 1_000, max: 100_000, step: 1_000 } as const;
 export const LOOKBACK_OPTIONS = [
   { days: null, label: "All history" },
@@ -10,6 +11,17 @@ export const LOOKBACK_OPTIONS = [
 export type LookbackDays = (typeof LOOKBACK_OPTIONS)[number]["days"];
 export type PickKind = "fit" | "rank" | "both";
 export type TradeSizes = Readonly<Record<Exclude<PickKind, "both">, number>>;
+
+/** Keep the default range available for client-side slicing. */
+export function paperBookRequestCap(requested: number | undefined): number | undefined {
+  return requested === undefined ? undefined : Math.max(DEFAULT_TOP_PICKS, requested);
+}
+
+/** Cap the displayed result at the picks available while a larger slice loads. */
+export function availableTopPicks(requested: number | undefined, loadedCap: number | undefined): number | undefined {
+  if (loadedCap === undefined) return requested;
+  return Math.min(requested ?? loadedCap, loadedCap);
+}
 
 export interface PickOutcome {
   status: "scored" | "held" | "skipped" | "pending";
