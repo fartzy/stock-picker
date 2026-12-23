@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-18",
+  "source": "Fidelity user-pasted confirmations and activity rows; one row per filled order",
+  "time_zone": "America/New_York",
+  "orders": [
+    {
+      "order_number": "2HC0D7VC",
+      "ticker": "CSQR",
+      "symbol_description": "CSQUARE INC COMMON STOCK",
+      "side": "sell",
+      "shares": 500.0,
+      "price": 17.28,
+      "executed_at": "2026-12-18T09:50:07-05:00",
+      "broker_net_amount": 8639.82,
+      "manual_fee": 0.18,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "order_date": "2026-12-18T09:50:07-05:00",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "price_improvement": 27.5,
+      "executions": [
+        {
+          "executed_at": "2026-12-18T09:50:07-05:00",
+          "shares": 500.0,
+          "price": 17.28,
+          "broker_net_amount": 8639.82
+        }
+      ]
+    },
+    {
+      "order_number": "2HC06PFJ",
+      "ticker": "CSQR",
+      "symbol_description": "CSQUARE INC COMMON STOCK",
+      "side": "sell",
+      "shares": 300.0,
+      "price": 17.18648233,
+      "executed_at": "2026-12-18T09:50:56-05:00",
+      "broker_net_amount": 5155.82,
+      "manual_fee": 0.12,
+      "timestamp_source": "user-pasted broker confirmation; share-weighted fill price across 4 lots",
+      "market_session": "standard",
+      "status": "Filled",
+      "execution_lot_count": 4,
+      "order_date": "2026-12-18T09:50:56-05:00",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-12-18T09:50:56-05:00",
+          "shares": 100.0,
+          "price": 17.18,
+          "broker_net_amount": 1717.96
+        },
+        {
+          "executed_at": "2026-12-18T09:50:56-05:00",
+          "shares": 47.0,
+          "price": 17.2001,
+          "broker_net_amount": 808.38
+        },
+        {
+          "executed_at": "2026-12-18T09:50:56-05:00",
+          "shares": 53.0,
+          "price": 17.18,
+          "broker_net_amount": 910.52
+        },
+        {
+          "executed_at": "2026-12-18T09:50:56-05:00",
+          "shares": 100.0,
+          "price": 17.19,
+          "broker_net_amount": 1718.96
+        }
+      ]
+    },
+    {
+      "order_number": "2HC0JZ2V",
+      "ticker": "CSQR",
+      "symbol_description": "CSQUARE INC COMMON STOCK",
+      "side": "sell",
+      "shares": 100.0,
+      "price": 17.225,
+      "executed_at": "2026-12-18T09:53:05-05:00",
+      "broker_net_amount": 1722.46,
+      "manual_fee": 0.04,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "order_date": "2026-12-18T09:53:05-05:00",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-12-18T09:53:05-05:00",
+          "shares": 100.0,
+          "price": 17.225,
+          "broker_net_amount": 1722.46
+        }
+      ]
+    },
+    {
+      "order_number": "2HC0FP7W",
+      "ticker": "CSQR",
+      "symbol_description": "CSQUARE INC COMMON STOCK",
+      "side": "sell",
+      "shares": 100.0,
+      "price": 17.195,
+      "executed_at": "2026-12-18T09:56:56-05:00",
+      "broker_net_amount": 1719.46,
+      "manual_fee": 0.04,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "order_date": "2026-12-18T09:56:55-05:00",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "price_improvement": 3.5,
+      "executions": [
+        {
+          "executed_at": "2026-12-18T09:56:56-05:00",
+          "shares": 100.0,
+          "price": 17.195,
+          "broker_net_amount": 1719.46
+        }
+      ]
+    },
+    {
+      "order_number": "2HC0LHX6",
+      "ticker": "SIND",
+      "symbol_description": "SINDA LTD ORD USD0.0001",
+      "side": "buy",
+      "shares": 500.0,
+      "price": 10.0684,
+      "executed_at": "2026-12-18T10:05:28-05:00",
+      "order_date": "2026-12-18T10:05:27-05:00",
+      "broker_net_amount": 5034.2,
+      "manual_fee": 0.0,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "price_improvement": 3.3,
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "executions": [
+        {
+          "executed_at": "2026-12-18T10:05:28-05:00",
+          "shares": 500.0,
+          "price": 10.0684,
+          "broker_net_amount": 5034.2
+        }
+      ]
+    },
+    {
+      "order_number": "2HC0JJYP",
+      "ticker": "HIMS",
+      "symbol_description": "HIMS &HERS HEALTH INC COM CL A",
+      "side": "buy",
+      "shares": 350.0,
+      "price": 12.915,
+      "executed_at": "2026-12-18T10:07:53-05:00",
+      "order_date": "2026-12-18T10:07:52-05:00",
+      "broker_net_amount": 4520.25,
+      "manual_fee": 0.0,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "status": "Filled",
+      "execution_lot_count": 2,
+      "executions": [
+        {
+          "executed_at": "2026-12-18T10:07:53-05:00",
+          "shares": 200.0,
+          "price": 12.915,
+          "broker_net_amount": 2583.0
+        },
+        {
+          "executed_at": "2026-12-18T10:07:53-05:00",
+          "shares": 150.0,
+          "price": 12.915,
+          "broker_net_amount": 1937.25
+        }
+      ]
+    },
+    {
+      "order_number": "2HC0M841",
+      "ticker": "SIND",
+      "symbol_description": "SINDA LTD ORD USD0.0001",
+      "side": "buy",
+      "shares": 100.0,
+      "price": 10.0001,
+      "executed_at": "2026-12-18T10:10:07-05:00",
+      "order_date": "2026-12-18T10:10:07-05:00",
+      "broker_net_amount": 1000.01,
+      "manual_fee": 0.0,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "executions": [
+        {
+          "executed_at": "2026-12-18T10:10:07-05:00",
+          "shares": 100.0,
+          "price": 10.0001,
+          "broker_net_amount": 1000.01
+        }
+      ]
+    },
+    {
+      "order_number": "2HC13TJ5",
+      "ticker": "SIND",
+      "symbol_description": "SINDA LTD ORD USD0.0001",
+      "side": "buy",
+      "shares": 100.0,
+      "price": 10.855,
+      "executed_at": "2026-12-18T12:12:21-05:00",
+      "order_date": "2026-12-18T12:12:21-05:00",
+      "broker_net_amount": 1085.5,
+      "manual_fee": 0.0,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "executions": [
+        {
+          "executed_at": "2026-12-18T12:12:21-05:00",
+          "shares": 100.0,
+          "price": 10.855,
+          "broker_net_amount": 1085.5
+        }
+      ]
+    },
+    {
+      "order_number": "2HC1GW9M",
+      "ticker": "SIND",
+      "symbol_description": "SINDA LTD ORD USD0.0001",
+      "side": "sell",
+      "shares": 700.0,
+      "price": 10.9201,
+      "executed_at": "2026-12-18T12:50:32-05:00",
+      "order_date": "2026-12-18T12:50:32-05:00",
+      "broker_net_amount": 7643.91,
+      "manual_fee": 0.16,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "executions": [
+        {
+          "executed_at": "2026-12-18T12:50:32-05:00",
+          "shares": 700.0,
+          "price": 10.9201,
+          "broker_net_amount": 7643.91
+        }
+      ]
+    }
+  ],
+  "note": "Only executed shares are logged. Broker net amounts and actual gross-minus-net fees are preserved. December 18 2026 is during Eastern Standard Time. Confirmation net is before the fee."
+}

@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-01",
+  "source": "Fidelity user-pasted confirmations; one row per filled order",
+  "time_zone": "America/New_York",
+  "note": "Only executed shares are logged. Broker net amounts and actual gross-minus-net fees are preserved. Canceled orders do not create trades.",
+  "orders": [
+    {
+      "order_number": "2GF07Q6Q",
+      "ticker": "GPI",
+      "symbol_description": "GROUP 1 AUTOMOTIVE INC",
+      "side": "sell",
+      "shares": 10.0,
+      "price": 261.925,
+      "executed_at": "2026-12-01T09:31:47-05:00",
+      "order_date": "2026-12-01T09:31:47-05:00",
+      "broker_net_amount": 2619.19,
+      "manual_fee": 0.06,
+      "fee_source": "Exact difference between executed shares times fill price and broker net proceeds; no assumed trading cost.",
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-12-01T09:31:47-05:00",
+          "shares": 10.0,
+          "price": 261.925,
+          "broker_net_amount": 2619.19
+        }
+      ]
+    },
+    {
+      "order_number": "2GF09CDN",
+      "ticker": "MLYS",
+      "symbol_description": "MINERALYS THERAPEUTICS INC COM",
+      "side": "buy",
+      "shares": 400.0,
+      "price": 16.325,
+      "executed_at": "2026-12-01T09:48:10-05:00",
+      "order_date": "2026-12-01T09:48:09-05:00",
+      "broker_net_amount": 6530.00,
+      "manual_fee": 0.0,
+      "fee_source": "Exact difference between broker net cost and executed shares times fill price; no assumed trading cost.",
+      "total_price_improvement": 18.0,
+      "status": "Filled",
+      "execution_lot_count": 2,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-12-01T09:48:10-05:00",
+          "shares": 100.0,
+          "price": 16.43,
+          "broker_net_amount": 1643.00
+        },
+        {
+          "executed_at": "2026-12-01T09:48:10-05:00",
+          "shares": 300.0,
+          "price": 16.29,
+          "broker_net_amount": 4887.00
+        }
+      ]
+    },
+    {
+      "order_number": "2GF00NQ4",
+      "ticker": "CSQR",
+      "symbol_description": "CSQUARE INC COMMON STOCK",
+      "side": "sell",
+      "shares": 50.0,
+      "price": 16.33,
+      "executed_at": "2026-12-01T09:49:49-05:00",
+      "order_date": "2026-12-01T09:49:49-05:00",
+      "broker_net_amount": 816.48,
+      "manual_fee": 0.02,
+      "fee_source": "Exact difference between executed shares times fill price and broker net proceeds; no assumed trading cost.",
+      "total_price_improvement": 1.0,
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-12-01T09:49:49-05:00",
+          "shares": 50.0,
+          "price": 16.33,
+          "broker_net_amount": 816.48
+        }
+      ]
+    },
+    {
+      "order_number": "2GF0F49B",
+      "ticker": "MLYS",
+      "symbol_description": "MINERALYS THERAPEUTICS INC COM",
+      "side": "buy",
+      "shares": 100.0,
+      "price": 16.08,
+      "executed_at": "2026-12-01T10:01:55-05:00",
+      "order_date": "2026-12-01T10:01:54-05:00",
+      "broker_net_amount": 1608.00,
+      "manual_fee": 0.0,
+      "fee_source": "Exact difference between broker net cost and executed shares times fill price; no assumed trading cost.",
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-12-01T10:01:55-05:00",
+          "shares": 100.0,
+          "price": 16.08,
+          "broker_net_amount": 1608.00
+        }
+      ]
+    },
+    {
+      "order_number": "2GF1MCRZ",
+      "ticker": "MLYS",
+      "symbol_description": "MINERALYS THERAPEUTICS INC COM",
+      "side": "buy",
+      "shares": 300.0,
+      "price": 15.485,
+      "executed_at": "2026-12-01T13:50:57-05:00",
+      "order_date": "2026-12-01T13:50:57-05:00",
+      "broker_net_amount": 4645.50,
+      "manual_fee": 0.0,
+      "fee_source": "Exact difference between broker net cost and executed shares times fill price; no assumed trading cost. Confirmation net dollar line was truncated; execution amount and activity total both $4,645.50.",
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-12-01T13:50:57-05:00",
+          "shares": 300.0,
+          "price": 15.485,
+          "broker_net_amount": 4645.50
+        }
+      ]
+    },
+    {
+      "order_number": "2GF1N2X8",
+      "ticker": "CSQR",
+      "symbol_description": "CSQUARE INC COMMON STOCK",
+      "side": "sell",
+      "shares": 50.0,
+      "price": 16.41,
+      "executed_at": "2026-12-01T13:51:42-05:00",
+      "order_date": "2026-12-01T13:51:42-05:00",
+      "broker_net_amount": 820.48,
+      "manual_fee": 0.02,
+      "fee_source": "Exact difference between executed shares times fill price and broker net proceeds; no assumed trading cost.",
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-12-01T13:51:42-05:00",
+          "shares": 50.0,
+          "price": 16.41,
+          "broker_net_amount": 820.48
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-17",
+  "source": "Fidelity user-pasted confirmations and activity rows; one row per filled order",
+  "time_zone": "America/New_York",
+  "orders": [
+    {
+      "order_number": null,
+      "ticker": "CSQR",
+      "symbol_description": "CSQUARE INC COMMON STOCK",
+      "side": "sell",
+      "shares": 150.0,
+      "price": 16.45,
+      "executed_at": "2026-12-17T12:00:00-05:00",
+      "broker_net_amount": 2467.44,
+      "manual_fee": 0.06,
+      "timestamp_source": "placeholder noon Eastern; activity row has no clock time or order number",
+      "market_session": "standard",
+      "status": "Filled",
+      "execution_lot_count": null,
+      "trade_type": "Margin",
+      "settlement_date": "2026-12-18",
+      "fee_source": "activity history Fees ($)"
+    },
+    {
+      "order_number": null,
+      "ticker": "INIO",
+      "symbol_description": "INNIO NV ORD NPV",
+      "side": "sell",
+      "shares": 700.0,
+      "price": 15.36,
+      "executed_at": "2026-12-17T12:00:00-05:00",
+      "broker_net_amount": 10751.77,
+      "manual_fee": 0.23,
+      "timestamp_source": "placeholder noon Eastern; activity row has no clock time or order number",
+      "market_session": "standard",
+      "status": "Filled",
+      "execution_lot_count": null,
+      "trade_type": "Margin",
+      "settlement_date": "2026-12-18",
+      "fee_source": "activity history Fees ($)"
+    }
+  ],
+  "note": "Activity-history rows only: no clock time and no order number. executed_at is a noon Eastern placeholder, not a confirmed fill time. Fees are the activity Fees column. December 17 2026 is during Eastern Standard Time."
+}

@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-03",
+  "source": "Fidelity user-pasted confirmations; one row per filled order",
+  "time_zone": "America/New_York",
+  "note": "Only executed shares are logged. Broker net amounts and actual gross-minus-net fees are preserved. Canceled orders do not create trades. No CSV was available, so fees come from the confirmation nets. December 3 2026 is during Eastern Standard Time.",
+  "orders": [
+    {
+      "order_number": "2GH0Q3X4",
+      "ticker": "HIMS",
+      "symbol_description": "HIMS &HERS HEALTH INC COM CL A",
+      "side": "buy",
+      "shares": 100.0,
+      "price": 14.92,
+      "executed_at": "2026-12-03T10:11:01-05:00",
+      "order_date": "2026-12-03T10:11:00-05:00",
+      "broker_net_amount": 1492.0,
+      "manual_fee": 0.0,
+      "fee_source": "Confirmation net dollar line was truncated at $1,492.0. Execution amount is $1,492.00, equal to 100 times $14.92, so the fee is zero.",
+      "total_price_improvement": 1.0,
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-12-03T10:11:01-05:00",
+          "shares": 100.0,
+          "price": 14.92,
+          "broker_net_amount": 1492.0
+        }
+      ]
+    },
+    {
+      "order_number": "2GH0PG0Q",
+      "ticker": "HIMS",
+      "symbol_description": "HIMS &HERS HEALTH INC COM CL A",
+      "side": "buy",
+      "shares": 20.0,
+      "price": 14.9799,
+      "executed_at": "2026-12-03T10:10:35-05:00",
+      "order_date": "2026-12-03T10:10:34-05:00",
+      "broker_net_amount": 299.6,
+      "manual_fee": 0.0,
+      "fee_source": "Confirmation net dollar line was truncated at $299.6. Execution amount is $299.60. 20 times $14.9799 is $299.598, a difference under $0.02, so the fee rounds to zero.",
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-12-03T10:10:35-05:00",
+          "shares": 20.0,
+          "price": 14.9799,
+          "broker_net_amount": 299.6
+        }
+      ]
+    },
+    {
+      "order_number": "2GH0GQVK",
+      "ticker": "PLBL",
+      "symbol_description": "POLIBELI GROUP LTD. ORD USD0.00001 CL A",
+      "side": "sell",
+      "shares": 50.0,
+      "price": 8.1201,
+      "executed_at": "2026-12-03T10:10:06-05:00",
+      "order_date": "2026-12-03T10:10:06-05:00",
+      "broker_net_amount": 406.01,
+      "manual_fee": 0.0,
+      "fee_source": "Confirmation net dollar line was truncated at $406.01. 50 times $8.1201 is $406.005, a difference under $0.02, so the fee rounds to zero.",
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-12-03T10:10:06-05:00",
+          "shares": 50.0,
+          "price": 8.1201,
+          "broker_net_amount": 406.01
+        }
+      ]
+    },
+    {
+      "order_number": "2GH0961V",
+      "ticker": "CSQR",
+      "symbol_description": "CSQUARE INC COMMON STOCK",
+      "side": "sell",
+      "shares": 100.0,
+      "price": 16.7,
+      "executed_at": "2026-12-03T09:34:41-05:00",
+      "order_date": "2026-12-03T09:34:40-05:00",
+      "broker_net_amount": 1669.96,
+      "manual_fee": 0.04,
+      "fee_source": "Exact difference between executed shares times fill price and broker net proceeds; no assumed trading cost.",
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-12-03T09:34:41-05:00",
+          "shares": 100.0,
+          "price": 16.7,
+          "broker_net_amount": 1669.96
+        }
+      ]
+    },
+    {
+      "order_number": "2GH06GY8",
+      "ticker": "MLYS",
+      "symbol_description": "MINERALYS THERAPEUTICS INC COM",
+      "side": "sell",
+      "shares": 400.0,
+      "price": 15.55,
+      "executed_at": "2026-12-03T09:33:16-05:00",
+      "order_date": "2026-12-03T09:33:16-05:00",
+      "broker_net_amount": 6219.87,
+      "manual_fee": 0.13,
+      "fee_source": "Exact difference between executed shares times fill price and broker net proceeds; no assumed trading cost.",
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-12-03T09:33:16-05:00",
+          "shares": 400.0,
+          "price": 15.55,
+          "broker_net_amount": 6219.87
+        }
+      ]
+    },
+    {
+      "order_number": "2GH07SJS",
+      "ticker": "NG",
+      "symbol_description": "NOVAGOLD CORPORATION USD0.001",
+      "side": "sell",
+      "shares": 1000.0,
+      "price": 5.42,
+      "executed_at": "2026-12-03T09:32:01-05:00",
+      "order_date": "2026-12-03T09:32:01-05:00",
+      "broker_net_amount": 5419.88,
+      "manual_fee": 0.12,
+      "fee_source": "Exact difference between executed shares times fill price and broker net proceeds; no assumed trading cost.",
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-12-03T09:32:01-05:00",
+          "shares": 1000.0,
+          "price": 5.42,
+          "broker_net_amount": 5419.88
+        }
+      ]
+    },
+    {
+      "order_number": "2GH0ZX4M",
+      "ticker": "CSQR",
+      "symbol_description": "CSQUARE INC COMMON STOCK",
+      "side": "sell",
+      "shares": 50.0,
+      "price": 16.96,
+      "executed_at": "2026-12-03T11:06:23-05:00",
+      "order_date": "2026-12-03T11:06:23-05:00",
+      "broker_net_amount": 847.98,
+      "manual_fee": 0.02,
+      "fee_source": "Exact difference between executed shares times fill price and broker net proceeds; no assumed trading cost.",
+      "total_price_improvement": 3.0,
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-12-03T11:06:23-05:00",
+          "shares": 50.0,
+          "price": 16.96,
+          "broker_net_amount": 847.98
+        }
+      ]
+    },
+    {
+      "order_number": "2GH0VSKG",
+      "ticker": "INIO",
+      "symbol_description": "INNIO NV ORD NPV",
+      "side": "buy",
+      "shares": 400.0,
+      "price": 16.335,
+      "executed_at": "2026-12-03T10:59:39-05:00",
+      "order_date": "2026-12-03T10:59:38-05:00",
+      "broker_net_amount": 6534.0,
+      "manual_fee": 0.0,
+      "fee_source": "Confirmation net dollar line was truncated at $6,534.00. Execution amount is $6,534.00, equal to 400 times $16.335, so the fee is zero.",
+      "total_price_improvement": 2.0,
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-12-03T10:59:39-05:00",
+          "shares": 400.0,
+          "price": 16.335,
+          "broker_net_amount": 6534.0
+        }
+      ]
+    }
+  ]
+}

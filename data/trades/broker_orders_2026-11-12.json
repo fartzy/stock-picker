@@ -1,0 +1,410 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-11-12",
+  "source": "Fidelity user-pasted confirmations and downloaded Activity & Orders HTML; one row per filled order",
+  "time_zone": "America/New_York",
+  "note": "Only executed shares are logged. Broker net amounts and actual gross-minus-net fees are preserved. Canceled orders do not create trades.",
+  "orders": [
+    {
+      "order_number": "2FG0MT1Q",
+      "ticker": "HURN",
+      "symbol_description": "HURON CONSULTING GROUP INC",
+      "side": "buy",
+      "shares": 40.0,
+      "price": 168.55,
+      "executed_at": "2026-11-12T09:38:26-05:00",
+      "order_date": "2026-11-12T09:38:26-05:00",
+      "broker_net_amount": 6742.0,
+      "manual_fee": 0.0,
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "total_price_improvement": 20.0,
+      "price_improvement_note": "Already reflected in the execution price; not an additional cash credit.",
+      "executions": [
+        {
+          "executed_at": "2026-11-12T09:38:26-05:00",
+          "shares": 40.0,
+          "price": 168.55,
+          "broker_net_amount": 6742.0
+        }
+      ]
+    },
+    {
+      "order_number": "2FG0S01J",
+      "ticker": "CSQR",
+      "symbol_description": "CSQUARE INC COMMON STOCK",
+      "side": "buy",
+      "shares": 10.0,
+      "price": 16.95,
+      "executed_at": "2026-11-12T10:18:05-05:00",
+      "order_date": "2026-11-12T10:18:04-05:00",
+      "broker_net_amount": 169.5,
+      "manual_fee": 0.0,
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "total_price_improvement": 0.5,
+      "price_improvement_note": "Already reflected in the execution price; not an additional cash credit.",
+      "executions": [
+        {
+          "executed_at": "2026-11-12T10:18:05-05:00",
+          "shares": 10.0,
+          "price": 16.95,
+          "broker_net_amount": 169.5
+        }
+      ]
+    },
+    {
+      "order_number": "2FG11V74",
+      "ticker": "CSQR",
+      "symbol_description": "CSQUARE INC COMMON STOCK",
+      "side": "buy",
+      "shares": 10.0,
+      "price": 17.005,
+      "executed_at": "2026-11-12T10:26:28-05:00",
+      "order_date": "2026-11-12T10:26:28-05:00",
+      "broker_net_amount": 170.05,
+      "manual_fee": 0.0,
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-11-12T10:26:28-05:00",
+          "shares": 10.0,
+          "price": 17.005,
+          "broker_net_amount": 170.05
+        }
+      ]
+    },
+    {
+      "order_number": "2FG0RTM3",
+      "ticker": "CSQR",
+      "symbol_description": "CSQUARE INC COMMON STOCK",
+      "side": "buy",
+      "shares": 10.0,
+      "price": 16.81,
+      "executed_at": "2026-11-12T10:07:46-05:00",
+      "order_date": "2026-11-12T10:07:46-05:00",
+      "broker_net_amount": 168.1,
+      "manual_fee": 0.0,
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-11-12T10:07:46-05:00",
+          "shares": 10.0,
+          "price": 16.81,
+          "broker_net_amount": 168.1
+        }
+      ],
+      "total_price_improvement": 1.1,
+      "price_improvement_note": "Already reflected in the execution price; not an additional cash credit."
+    },
+    {
+      "order_number": "2FG1FY3P",
+      "ticker": "CSQR",
+      "symbol_description": "CSQUARE INC COMMON STOCK",
+      "side": "buy",
+      "shares": 10.0,
+      "price": 16.91,
+      "executed_at": "2026-11-12T12:31:06-05:00",
+      "order_date": "2026-11-12T12:31:06-05:00",
+      "broker_net_amount": 169.1,
+      "manual_fee": 0.0,
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-11-12T12:31:06-05:00",
+          "shares": 10.0,
+          "price": 16.91,
+          "broker_net_amount": 169.1
+        }
+      ]
+    },
+    {
+      "order_number": "2FG1J0HJ",
+      "ticker": "BGSI",
+      "symbol_description": "BOYD GROUP SERVICES INC COM NPV",
+      "side": "buy",
+      "shares": 5.0,
+      "price": 74.7405,
+      "executed_at": "2026-11-12T12:41:05-05:00",
+      "order_date": "2026-11-12T12:41:05-05:00",
+      "broker_net_amount": 373.7,
+      "manual_fee": 0.0,
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-11-12T12:41:05-05:00",
+          "shares": 5.0,
+          "price": 74.7405,
+          "broker_net_amount": 373.7
+        }
+      ]
+    },
+    {
+      "order_number": "2FG0H931",
+      "ticker": "BGSI",
+      "symbol_description": "BOYD GROUP SERVICES INC COM NPV",
+      "side": "buy",
+      "shares": 5.0,
+      "price": 74.445,
+      "executed_at": "2026-11-12T09:44:41-05:00",
+      "order_date": "2026-11-12T09:44:40-05:00",
+      "broker_net_amount": 372.23,
+      "manual_fee": 0.0,
+      "execution_lot_count": 1,
+      "timestamp_source": "downloaded Fidelity Activity & Orders HTML execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "total_price_improvement": 1.78,
+      "price_improvement_note": "Already reflected in the execution price; not an additional cash credit.",
+      "cash_rounding_note": "5 shares at $74.445 equals $372.225 before cash rounding; broker reports $372.23. Rounding is not a fee.",
+      "source_html": "Portfolio Activity & Orders.html",
+      "source_html_sha256": "8eef1bb1451d4b2683171b1ba655da0ac9a485b54de3a7b9453b6331ce7fa026",
+      "executions": [
+        {
+          "executed_at": "2026-11-12T09:44:41-05:00",
+          "shares": 5.0,
+          "price": 74.445,
+          "broker_net_amount": 372.23
+        }
+      ]
+    },
+    {
+      "order_number": "2FG25RY5",
+      "ticker": "RCUS",
+      "symbol_description": "ARCUS BIOSCIENCES INC COM",
+      "side": "buy",
+      "shares": 100.0,
+      "price": 17.98,
+      "executed_at": "2026-11-12T15:36:11-05:00",
+      "order_date": "2026-11-12T15:36:11-05:00",
+      "broker_net_amount": 1798.0,
+      "manual_fee": 0.0,
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "total_price_improvement": 1.0,
+      "price_improvement_note": "Already reflected in the execution price; not an additional cash credit.",
+      "executions": [
+        {
+          "executed_at": "2026-11-12T15:36:11-05:00",
+          "shares": 100.0,
+          "price": 17.98,
+          "broker_net_amount": 1798.0
+        }
+      ]
+    },
+    {
+      "order_number": "2FG26G0H",
+      "ticker": "HURN",
+      "symbol_description": "HURON CONSULTING GROUP INC",
+      "side": "buy",
+      "shares": 5.0,
+      "price": 166.71,
+      "executed_at": "2026-11-12T15:37:13-05:00",
+      "order_date": "2026-11-12T15:37:13-05:00",
+      "broker_net_amount": 833.55,
+      "manual_fee": 0.0,
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "total_price_improvement": 1.1,
+      "price_improvement_note": "Already reflected in the execution price; not an additional cash credit.",
+      "executions": [
+        {
+          "executed_at": "2026-11-12T15:37:13-05:00",
+          "shares": 5.0,
+          "price": 166.71,
+          "broker_net_amount": 833.55
+        }
+      ]
+    },
+    {
+      "order_number": "2FG29SSF",
+      "ticker": "BGSI",
+      "symbol_description": "BOYD GROUP SERVICES INC COM NPV",
+      "side": "buy",
+      "shares": 5.0,
+      "price": 74.3999,
+      "executed_at": "2026-11-12T15:38:14-05:00",
+      "order_date": "2026-11-12T15:38:13-05:00",
+      "broker_net_amount": 372.0,
+      "manual_fee": 0.0,
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "cash_rounding_note": "5 shares at $74.3999 equals $371.9995 before cash rounding; broker reports $372.00. Rounding is not a fee.",
+      "executions": [
+        {
+          "executed_at": "2026-11-12T15:38:14-05:00",
+          "shares": 5.0,
+          "price": 74.3999,
+          "broker_net_amount": 372.0
+        }
+      ]
+    },
+    {
+      "order_number": "2FG2CTXJ",
+      "ticker": "RCUS",
+      "symbol_description": "ARCUS BIOSCIENCES INC COM",
+      "side": "buy",
+      "shares": 50.0,
+      "price": 17.965,
+      "executed_at": "2026-11-12T15:39:40-05:00",
+      "order_date": "2026-11-12T15:39:39-05:00",
+      "broker_net_amount": 898.25,
+      "manual_fee": 0.0,
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-11-12T15:39:40-05:00",
+          "shares": 50.0,
+          "price": 17.965,
+          "broker_net_amount": 898.25
+        }
+      ]
+    },
+    {
+      "order_number": "2FG26H60",
+      "ticker": "CLF",
+      "symbol_description": "CLEVELAND-CLIFFS INC NEW COM",
+      "shares": 100.0,
+      "price": 13.135,
+      "executed_at": "2026-11-12T15:41:56-05:00",
+      "order_date": "2026-11-12T15:41:56-05:00",
+      "broker_net_amount": 1313.5,
+      "side": "buy",
+      "manual_fee": 0.0,
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-11-12T15:41:56-05:00",
+          "shares": 100.0,
+          "price": 13.135,
+          "broker_net_amount": 1313.5
+        }
+      ]
+    },
+    {
+      "order_number": "2FG2G0NR",
+      "ticker": "CLF",
+      "symbol_description": "CLEVELAND-CLIFFS INC NEW COM",
+      "shares": 100.0,
+      "price": 13.115,
+      "executed_at": "2026-11-12T15:57:55-05:00",
+      "order_date": "2026-11-12T15:57:55-05:00",
+      "broker_net_amount": 1311.47,
+      "side": "sell",
+      "manual_fee": 0.03,
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "fee_source": "Exact difference between executed shares times fill price and broker net proceeds; no assumed trading cost.",
+      "executions": [
+        {
+          "executed_at": "2026-11-12T15:57:55-05:00",
+          "shares": 100.0,
+          "price": 13.115,
+          "broker_net_amount": 1311.47
+        }
+      ]
+    },
+    {
+      "order_number": "2FG2MDZP",
+      "ticker": "RCUS",
+      "symbol_description": "ARCUS BIOSCIENCES INC COM",
+      "shares": 150.0,
+      "price": 17.795,
+      "executed_at": "2026-11-12T15:58:42-05:00",
+      "order_date": "2026-11-12T15:58:41-05:00",
+      "broker_net_amount": 2669.19,
+      "total_price_improvement": 0.75,
+      "price_improvement_note": "Already reflected in the execution price; not an additional cash credit.",
+      "side": "sell",
+      "manual_fee": 0.06,
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "fee_source": "Exact difference between executed shares times fill price and broker net proceeds; no assumed trading cost.",
+      "executions": [
+        {
+          "executed_at": "2026-11-12T15:58:42-05:00",
+          "shares": 150.0,
+          "price": 17.795,
+          "broker_net_amount": 2669.19
+        }
+      ]
+    }
+  ],
+  "excluded_tickers": [
+    "BETZ"
+  ]
+}
