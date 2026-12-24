@@ -1,11 +1,27 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import {
-  benchmarkDates, compareStrategyToBenchmark, DEFAULT_TRADE_SIZE, loadStrategyBenchmarks, TRADE_SIZE_RANGE,
+  availableTopPicks, benchmarkDates, compareStrategyToBenchmark, DEFAULT_TRADE_SIZE, loadStrategyBenchmarks, paperBookRequestCap, TRADE_SIZE_RANGE,
   overnightSelectionKey, overnightTradeReturn, selectOvernightExitRows, simulateBook, simulateOvernightHold, simulatePick, simulationDay,
   returnOnAverageDailyCapital, summarizeOvernightExit, summarizeOvernightHistory, summarizeOvernightHold,
   summarizeSelectedOvernightHistory,
 } from "../src/whatIf.js";
+
+test("decreasing the default top-pick count reuses one request and slices the loaded data", () => {
+  const selections = [5, 4, 3];
+  assert.deepEqual(selections.map(paperBookRequestCap), [5, 5, 5]);
+  assert.deepEqual(selections.map((requested) => availableTopPicks(requested, 5)), selections);
+});
+
+test("larger and all-pick selections display the loaded limit until the response arrives", () => {
+  assert.equal(paperBookRequestCap(8), 8);
+  assert.equal(availableTopPicks(8, 5), 5);
+  assert.equal(availableTopPicks(8, 8), 8);
+  assert.equal(paperBookRequestCap(undefined), undefined);
+  assert.equal(availableTopPicks(undefined, 5), 5);
+  assert.equal(availableTopPicks(undefined, undefined), undefined);
+  assert.equal(availableTopPicks(3, undefined), 3);
+});
 
 const pick = (session_return, extra = {}) => ({
   ticker: "AAA", rank: 1, predicted: 0.01, open_price: 100, close_price: null,

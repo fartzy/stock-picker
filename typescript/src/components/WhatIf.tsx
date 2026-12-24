@@ -19,9 +19,9 @@ import { ColumnTitle, DataTable, NewsCell, ScoreCell, TickerCell, UsdCell } from
 import { Diff } from "./Diff";
 import { formatUsd } from "../format";
 import {
-  benchmarkDates, compareStrategyToBenchmark, DEFAULT_TRADE_SIZE, loadStrategyBenchmarks,
+  availableTopPicks, benchmarkDates, compareStrategyToBenchmark, DEFAULT_TOP_PICKS, DEFAULT_TRADE_SIZE, loadStrategyBenchmarks,
   LOOKBACK_OPTIONS, TRADE_SIZE_RANGE, overnightSelectionKey, overnightTradeReturn, returnOnAverageDailyCapital,
-  selectOvernightExitRows, simulateBook,
+  paperBookRequestCap, selectOvernightExitRows, simulateBook,
   simulateOvernightHold, simulationDay, summarizeOvernightExit, summarizeSelectedOvernightHistory,
   type BenchmarkLoad,
   type LookbackDays, type MoneySummary, type OvernightExitMode, type OvernightExitRule,
@@ -98,7 +98,7 @@ function heldUntilOpen(row: SimulatedPick, mode: OvernightExitMode, custom: Read
 
 function exitGapLabel(actual: OvernightActualRow | undefined): string {
   if (!actual) return "Open not loaded";
-  if (actual.status === "awaiting_next_open") return "Awaiting open";
+  if (actual.status === "awaiting_next_open") return "Awaiting next open";
   if (actual.status === "corporate_action") return actual.reason ? `No open · ${actual.reason}` : "No open · corporate action";
   if (actual.status === "unavailable") return "Open unavailable";
   if (actual.status === "observed") return "Close mismatch";
@@ -442,6 +442,7 @@ function ListTable({
                 : <Pct value={exitReturn(row, exitMode, actuals?.get(row.ticker), custom, dollarsPerTrade, overnightPortion)} /> },
             { key: "hold-exit", header: "Exit", when: !!holdRows, cell: (row) => <HoldExitCell result={holdRows?.get(row.ticker)} row={row} /> },
             { key: "exit", header: "Exit", when: exitMode !== "close" && !holdRows, cell: (row) => {
+              if (row.hypothetical.status === "pending") return <span className="muted">Awaiting close</span>;
               const eligible = row.hypothetical.status === "scored" || row.hypothetical.status === "held";
               if (!eligible) return <span className="muted">Excluded</span>;
               if (exitMode === "custom") return <label className="what-if-exit-choice">
@@ -507,17 +508,17 @@ function DayCard({
   onToggleHold: (strategy: StrategyKind, ticker: string) => void;
 }) {
   const [isOpen, setIsOpen] = useState(false);
-  function exitPnl(strategy: StrategyKind): number | null {
+  function exitValue(strategy: StrategyKind) {
     const money = day[`${strategy}_money`];
-    if (exitMode === "close") return money.pnl;
+    if (exitMode === "close") return <Dollars value={money.pnl} />;
     const actualsForDay = actuals ?? EMPTY_OVERNIGHT_ACTUALS;
     // Match the headline and trade details: purchase to the selected sale,
     // including positions the rule sells at the close.
-    return summarizeOvernightExit(day[strategy], actualsForDay,
-      tradeSizes[strategy], money, overnightPortion / 100, exitMode, custom[strategy]).pnl;
+    const { pnl } = summarizeOvernightExit(day[strategy], actualsForDay,
+      tradeSizes[strategy], money, overnightPortion / 100, exitMode, custom[strategy]);
+    if (pnl !== null) return <Dollars value={pnl} />;
+    return <span className="muted">{money.pending > 0 ? "Awaiting close" : "Awaiting next open"}</span>;
   }
-  const rankExitPnl = kind !== "fit" ? exitPnl("rank") : null;
-  const fitExitPnl = kind !== "rank" ? exitPnl("fit") : null;
   function holdResult(strategy: StrategyKind) {
     if (!hold) return null;
     return summarizeHold(day[strategy], hold.paths, hold.gainPct, hold.dropPct, hold.days, tradeSizes[strategy], hold.ties);
@@ -552,8 +553,7 @@ function DayCard({
                     label: exitMode === "close" ? "Rank" : "Rank exit",
                     value: (
                       <>
-                        {day.rank.length} {exitMode === "close" && <Pct value={day.rank_avg} />} · {rankExitPnl === null && exitMode !== "close"
-                          ? <span className="muted">Awaiting open</span> : <Dollars value={rankExitPnl} />}
+                        {day.rank.length} {exitMode === "close" && <Pct value={day.rank_avg} />} · {exitValue("rank")}
                       </>
                     ),
                   },
@@ -566,8 +566,7 @@ function DayCard({
                     label: exitMode === "close" ? "Fit" : "Fit exit",
                     value: (
                       <>
-                        {day.fit.length} {exitMode === "close" && <Pct value={day.fit_avg} />} · {fitExitPnl === null && exitMode !== "close"
-                          ? <span className="muted">Awaiting open</span> : <Dollars value={fitExitPnl} />}
+                        {day.fit.length} {exitMode === "close" && <Pct value={day.fit_avg} />} · {exitValue("fit")}
                       </>
                     ),
                   },
@@ -680,8 +679,8 @@ function StrategyControl({
 export default function WhatIf() {
   const [rankOn, setRankOn] = useState(true);
   const [fitOn, setFitOn] = useState(true);
-  const [rankText, setRankText] = useState("5");
-  const [fitText, setFitText] = useState("5");
+  const [rankText, setRankText] = useState(String(DEFAULT_TOP_PICKS));
+  const [fitText, setFitText] = useState(String(DEFAULT_TOP_PICKS));
   const [tradeSizes, setTradeSizes] = useState<TradeSizes>({ rank: DEFAULT_TRADE_SIZE, fit: DEFAULT_TRADE_SIZE });
   const [lookbackDays, setLookbackDays] = useState<LookbackDays>(null);
   const [applyNewsSkips, setApplyNewsSkips] = useState(false);
@@ -706,24 +705,24 @@ export default function WhatIf() {
   const benchmarkCache = useRef(new Map<string, Promise<BenchmarkLoad>>());
   const actualsCache = useRef(new Map<string, Map<string, OvernightActualRow>>());
   const [, setActualsRevision] = useState(0);
-  // Selection uses original ranks before exclusions, so the API can apply the
-  // same caps without downloading every historical Fit candidate.
-  const fitCap = parseTop(fitText);
-  const rankCap = parseTop(rankText);
+  const fitRequested = parseTop(fitText);
+  const rankRequested = parseTop(rankText);
+  const fitCap = paperBookRequestCap(fitRequested);
+  const rankCap = paperBookRequestCap(rankRequested);
   const { data: loaded, error } = useFetchData(async (signal) => ({
     book: await fetchPaperBook("both", undefined, fitCap, rankCap, signal), fitCap, rankCap,
   }), {
     deps: [refresh, fitCap, rankCap], intervalMs: 60_000,
   });
-  // Do not show a previously smaller slice as the result of a larger selection.
-  const raw = loaded?.fitCap === fitCap && loaded?.rankCap === rankCap ? loaded?.book ?? null : null;
+  const raw = loaded?.book ?? null;
   const selectedReplayDay = replayDay ?? raw?.days[0]?.as_of ?? "";
   const { data: blacklistedTickers, error: blacklistError } = useFetchData(fetchBlacklistedTickers, {
     deps: [refresh], intervalMs: 60_000,
   });
   const { data: trainingRuns } = useFetchData(fetchTrainingRuns, { deps: [] });
-  const rankAsked = rankOn ? parseTop(rankText) : undefined;
-  const fitAsked = fitOn ? parseTop(fitText) : undefined;
+  const rankAsked = rankOn ? availableTopPicks(rankRequested, loaded?.rankCap) : undefined;
+  const fitAsked = fitOn ? availableTopPicks(fitRequested, loaded?.fitCap) : undefined;
+  const awaitingLargerSlice = (rankOn && rankAsked !== rankRequested) || (fitOn && fitAsked !== fitRequested);
   const kind: PickKind = rankOn && fitOn ? "both" : rankOn ? "rank" : "fit";
   // +0% / 1d resolves to Next morning open, so both settings share one calculation.
   const afterCloseRule = resolveAfterClose({
@@ -904,7 +903,13 @@ export default function WhatIf() {
     });
   }
 
-  if (error) return <div role="alert"><p className="error">{error}</p><button type="button" onClick={() => setRefresh((value) => value + 1)}>Retry</button></div>;
+  const loadError = error && (
+    <div role="alert">
+      <span className="error">Could not load picks: {error}</span>{" "}
+      <button type="button" className="icon-btn" onClick={() => setRefresh((value) => value + 1)}>Retry</button>
+    </div>
+  );
+  if (!raw && loadError) return loadError;
   if (!raw || !data) return <p className="muted">Loading…</p>;
   const currentBenchmarks = benchmarkData?.revision === refresh && benchmarkData.rankKey === rankKey
     && benchmarkData.fitKey === fitKey ? benchmarkData : null;
@@ -1029,6 +1034,8 @@ export default function WhatIf() {
         </>}
         {historyBusy && holdNextOpen && <span className="muted">Checking opens…</span>}
         {historyError && holdNextOpen && <span className="error" role="status">{historyError}</span>}
+        {awaitingLargerSlice && !error && <span className="muted" role="status">Loading more picks…</span>}
+        {loadError}
         {rebuildError && <span className="error">{rebuildError}</span>}
       </div>
       </div>

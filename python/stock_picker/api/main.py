@@ -35,9 +35,10 @@ def _lan_ip() -> str:
 
 def main() -> None:
     host = os.environ.get("STOCK_PICKER_API_HOST", DEFAULT_HOST)
+    port = int(os.environ.get("STOCK_PICKER_API_PORT", DEFAULT_PORT))
     if host == DEFAULT_HOST:
-        logger.info("phone Home Screen: http://%s:%s", _lan_ip(), DEFAULT_PORT)
-    uvicorn.run(app, host=host, port=DEFAULT_PORT)
+        logger.info("phone Home Screen: http://%s:%s", _lan_ip(), port)
+    uvicorn.run(app, host=host, port=port)
 
 
 if __name__ == "__main__":
