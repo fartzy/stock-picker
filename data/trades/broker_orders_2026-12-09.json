@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-09",
+  "source": "Fidelity activity row; one row per filled order",
+  "time_zone": "America/New_York",
+  "note": "Activity-history row only: no clock time and no order number. executed_at is a noon Eastern placeholder, not a confirmed fill time. Fee is the activity Fees column. December 9 2026 is during Eastern Standard Time.",
+  "orders": [
+    {
+      "order_number": null,
+      "ticker": "PLBL",
+      "symbol_description": "POLIBELI GROUP LTD. ORD USD0.00001 CL A",
+      "side": "sell",
+      "shares": 100.0,
+      "price": 7.82,
+      "executed_at": "2026-12-09T12:00:00-05:00",
+      "broker_net_amount": 781.97,
+      "manual_fee": 0.02,
+      "timestamp_source": "placeholder noon Eastern; activity row has no clock time or order number",
+      "market_session": "standard",
+      "trade_type": "Margin",
+      "settlement_date": "2026-12-10",
+      "fee_source": "activity history Fees ($)",
+      "status": "Filled",
+      "execution_lot_count": null
+    }
+  ]
+}

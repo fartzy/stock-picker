@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-11-30",
+  "source": "Fidelity user-pasted confirmations; one row per filled order",
+  "time_zone": "America/New_York",
+  "note": "Only executed shares are logged. Broker net amounts and actual gross-minus-net fees are preserved. Canceled orders do not create trades.",
+  "orders": [
+    {
+      "order_number": "2GE03R3Y",
+      "ticker": "LITE",
+      "symbol_description": "LUMENTUM HLDGS INC COM",
+      "side": "sell",
+      "shares": 5.0,
+      "price": 552.41,
+      "executed_at": "2026-11-30T09:35:06-05:00",
+      "order_date": "2026-11-30T09:35:06-05:00",
+      "broker_net_amount": 2761.99,
+      "manual_fee": 0.06,
+      "fee_source": "Exact difference between executed shares times fill price and broker net proceeds; no assumed trading cost.",
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-11-30T09:35:06-05:00",
+          "shares": 5.0,
+          "price": 552.41,
+          "broker_net_amount": 2761.99
+        }
+      ]
+    },
+    {
+      "order_number": "2GE00FR2",
+      "ticker": "EQPT",
+      "symbol_description": "EQUIPMENTSHARE.COM INC CLASS A COMMON STOCK",
+      "side": "sell",
+      "shares": 200.0,
+      "price": 16.835,
+      "executed_at": "2026-11-30T09:37:01-05:00",
+      "order_date": "2026-11-30T09:37:01-05:00",
+      "broker_net_amount": 3366.93,
+      "manual_fee": 0.07,
+      "fee_source": "Exact difference between executed shares times fill price and broker net proceeds; no assumed trading cost.",
+      "total_price_improvement": 6.0,
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-11-30T09:37:01-05:00",
+          "shares": 200.0,
+          "price": 16.835,
+          "broker_net_amount": 3366.93
+        }
+      ]
+    },
+    {
+      "order_number": "2GE03WW1",
+      "ticker": "BLKB",
+      "symbol_description": "BLACKBAUD INC",
+      "side": "sell",
+      "shares": 50.0,
+      "price": 53.224,
+      "executed_at": "2026-11-30T09:41:31-05:00",
+      "order_date": "2026-11-30T09:41:30-05:00",
+      "broker_net_amount": 2661.13,
+      "manual_fee": 0.07,
+      "fee_source": "Exact difference between executed shares times fill price and broker net proceeds; no assumed trading cost.",
+      "total_price_improvement": 22.69,
+      "status": "Filled",
+      "execution_lot_count": 2,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "note": "Two execution lots logged once as the order total.",
+      "executions": [
+        {
+          "executed_at": "2026-11-30T09:41:31-05:00",
+          "shares": 10.0,
+          "price": 53.24,
+          "broker_net_amount": 532.38
+        },
+        {
+          "executed_at": "2026-11-30T09:41:31-05:00",
+          "shares": 40.0,
+          "price": 53.22,
+          "broker_net_amount": 2128.75
+        }
+      ]
+    },
+    {
+      "order_number": "2GE036FC",
+      "ticker": "GPI",
+      "symbol_description": "GROUP 1 AUTOMOTIVE INC",
+      "side": "buy",
+      "shares": 10.0,
+      "price": 261.05,
+      "executed_at": "2026-11-30T09:40:56-05:00",
+      "order_date": "2026-11-30T09:40:56-05:00",
+      "broker_net_amount": 2610.50,
+      "manual_fee": 0.0,
+      "fee_source": "Exact difference between broker net cost and executed shares times fill price; no assumed trading cost.",
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Limit at $261.05",
+      "time_in_force": "Day",
+      "order_expiration": "2026-11-30T16:00:00-05:00",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-11-30T09:40:56-05:00",
+          "shares": 10.0,
+          "price": 261.05,
+          "broker_net_amount": 2610.50
+        }
+      ]
+    },
+    {
+      "order_number": "2GE06M59",
+      "ticker": "CSQR",
+      "symbol_description": "CSQUARE INC COMMON STOCK",
+      "side": "sell",
+      "shares": 100.0,
+      "price": 15.75,
+      "executed_at": "2026-11-30T09:43:05-05:00",
+      "order_date": "2026-11-30T09:43:04-05:00",
+      "broker_net_amount": 1574.96,
+      "manual_fee": 0.04,
+      "fee_source": "Exact difference between executed shares times fill price and broker net proceeds; no assumed trading cost.",
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-11-30T09:43:05-05:00",
+          "shares": 100.0,
+          "price": 15.75,
+          "broker_net_amount": 1574.96
+        }
+      ]
+    },
+    {
+      "order_number": "2GE07BH3",
+      "ticker": "PLBL",
+      "symbol_description": "POLIBELI GROUP LTD. ORD USD0.00001 CL A",
+      "side": "sell",
+      "shares": 50.0,
+      "price": 7.87,
+      "executed_at": "2026-11-30T09:45:37-05:00",
+      "order_date": "2026-11-30T09:45:36-05:00",
+      "broker_net_amount": 393.50,
+      "manual_fee": 0.0,
+      "fee_source": "Exact difference between executed shares times fill price and broker net proceeds; no assumed trading cost.",
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-11-30T09:45:37-05:00",
+          "shares": 50.0,
+          "price": 7.87,
+          "broker_net_amount": 393.50
+        }
+      ]
+    },
+    {
+      "order_number": "2GE1TLS4",
+      "ticker": "CSQR",
+      "symbol_description": "CSQUARE INC COMMON STOCK",
+      "side": "sell",
+      "shares": 100.0,
+      "price": 16.015,
+      "executed_at": "2026-11-30T14:09:47-05:00",
+      "order_date": "2026-11-30T14:09:47-05:00",
+      "broker_net_amount": 1601.46,
+      "manual_fee": 0.04,
+      "fee_source": "Exact difference between executed shares times fill price and broker net proceeds; no assumed trading cost.",
+      "total_price_improvement": 0.50,
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-11-30T14:09:47-05:00",
+          "shares": 100.0,
+          "price": 16.015,
+          "broker_net_amount": 1601.46
+        }
+      ]
+    }
+  ]
+}

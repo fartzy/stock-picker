@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-11-16",
+  "source": "Fidelity user-pasted confirmations; one row per filled order",
+  "time_zone": "America/New_York",
+  "note": "Only executed shares are logged. Broker net amounts and actual gross-minus-net fees are preserved. Canceled orders do not create trades.",
+  "orders": [
+    {
+      "order_number": "2G0060PT",
+      "ticker": "BGSI",
+      "symbol_description": "BOYD GROUP SERVICES INC COM NPV",
+      "side": "sell",
+      "shares": 60.0,
+      "price": 74.06,
+      "executed_at": "2026-11-16T09:45:56-05:00",
+      "order_date": "2026-11-16T09:45:56-05:00",
+      "broker_net_amount": 4443.5,
+      "manual_fee": 0.1,
+      "fee_source": "Exact difference between executed shares times fill price and broker net proceeds; no assumed trading cost.",
+      "total_price_improvement": 21.0,
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-11-16T09:45:56-05:00",
+          "shares": 60.0,
+          "price": 74.06,
+          "broker_net_amount": 4443.5
+        }
+      ]
+    },
+    {
+      "order_number": "2G003X7K",
+      "ticker": "GRAL",
+      "symbol_description": "GRAIL INC COM",
+      "side": "buy",
+      "shares": 40.0,
+      "price": 109.35,
+      "executed_at": "2026-11-16T09:41:05-05:00",
+      "order_date": "2026-11-16T09:41:05-05:00",
+      "broker_net_amount": 4374.0,
+      "manual_fee": 0.0,
+      "total_price_improvement": 6.0,
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-11-16T09:41:05-05:00",
+          "shares": 40.0,
+          "price": 109.35,
+          "broker_net_amount": 4374.0
+        }
+      ]
+    },
+    {
+      "order_number": "2G00TZPD",
+      "ticker": "EQPT",
+      "symbol_description": "EQUIPMENTSHARE.COM INC CLASS A COMMON STOCK",
+      "side": "sell",
+      "shares": 200.0,
+      "price": 14.62,
+      "executed_at": "2026-11-16T10:58:26-05:00",
+      "order_date": "2026-11-16T10:58:25-05:00",
+      "broker_net_amount": 2923.93,
+      "manual_fee": 0.07,
+      "fee_source": "Exact difference between executed shares times fill price and broker net proceeds; no assumed trading cost.",
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-11-16T10:58:26-05:00",
+          "shares": 200.0,
+          "price": 14.62,
+          "broker_net_amount": 2923.93
+        }
+      ]
+    }
+  ]
+}

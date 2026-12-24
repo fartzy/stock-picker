@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-08",
+  "source": "Fidelity user-pasted confirmations; one row per filled order",
+  "time_zone": "America/New_York",
+  "note": "Only executed shares are logged. Broker net amounts and actual gross-minus-net fees are preserved. Canceled orders do not create trades. No CSV was available, so fees come from the confirmation nets. December 8 2026 is during Eastern Standard Time.",
+  "orders": [
+    {
+      "order_number": "2H20384T",
+      "ticker": "RBRK",
+      "symbol_description": "RUBRIK INC. CL A",
+      "side": "sell",
+      "shares": 30.0,
+      "price": 118.1968,
+      "executed_at": "2026-12-08T09:51:19-05:00",
+      "order_date": "2026-12-08T09:51:18-05:00",
+      "broker_net_amount": 3545.82,
+      "manual_fee": 0.08,
+      "fee_source": "Exact difference between executed shares times fill price and broker net proceeds; no assumed trading cost. 30 times $118.1968 is $3,545.90; broker net is $3,545.82.",
+      "status": "Filled",
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-12-08T09:51:19-05:00",
+          "shares": 30.0,
+          "price": 118.1968,
+          "broker_net_amount": 3545.82
+        }
+      ]
+    }
+  ]
+}

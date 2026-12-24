@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-11-13",
+  "source": "Fidelity user-pasted confirmations; one row per filled order",
+  "time_zone": "America/New_York",
+  "note": "Only executed shares are logged. Broker net amounts and actual gross-minus-net fees are preserved. Canceled orders do not create trades.",
+  "orders": [
+    {
+      "order_number": "2FH07QWH",
+      "ticker": "HURN",
+      "symbol_description": "HURON CONSULTING GROUP INC",
+      "side": "sell",
+      "shares": 45.0,
+      "price": 169.99,
+      "executed_at": "2026-11-13T09:32:08-05:00",
+      "order_date": "2026-11-13T09:32:07-05:00",
+      "broker_net_amount": 7649.39,
+      "manual_fee": 0.16,
+      "fee_source": "Exact difference between executed shares times fill price and broker net proceeds; no assumed trading cost.",
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-11-13T09:32:08-05:00",
+          "shares": 45.0,
+          "price": 169.99,
+          "broker_net_amount": 7649.39
+        }
+      ]
+    },
+    {
+      "order_number": "2FH00GYD",
+      "ticker": "FSLY",
+      "symbol_description": "FASTLY INC CL A",
+      "side": "buy",
+      "shares": 100.0,
+      "price": 17.195,
+      "executed_at": "2026-11-13T09:38:19-05:00",
+      "order_date": "2026-11-13T09:38:19-05:00",
+      "broker_net_amount": 1719.5,
+      "manual_fee": 0.0,
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-11-13T09:38:19-05:00",
+          "shares": 100.0,
+          "price": 17.195,
+          "broker_net_amount": 1719.5
+        }
+      ]
+    },
+    {
+      "order_number": "2FH08HR4",
+      "ticker": "CLS",
+      "symbol_description": "CELESTICA INC COM NPV",
+      "side": "buy",
+      "shares": 20.0,
+      "price": 252.705,
+      "executed_at": "2026-11-13T09:36:42-05:00",
+      "order_date": "2026-11-13T09:36:42-05:00",
+      "broker_net_amount": 5054.1,
+      "manual_fee": 0.0,
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-11-13T09:36:42-05:00",
+          "shares": 20.0,
+          "price": 252.705,
+          "broker_net_amount": 5054.1
+        }
+      ]
+    },
+    {
+      "order_number": "2FH04GKT",
+      "ticker": "EQPT",
+      "symbol_description": "EQUIPMENTSHARE.COM INC CLASS A COMMON STOCK",
+      "side": "buy",
+      "shares": 500.0,
+      "price": 16.435,
+      "executed_at": "2026-11-13T09:36:08-05:00",
+      "order_date": "2026-11-13T09:36:08-05:00",
+      "broker_net_amount": 8217.5,
+      "manual_fee": 0.0,
+      "execution_lot_count": 1,
+      "timestamp_source": "user-pasted broker confirmation execution lot",
+      "market_session": "standard",
+      "order_type": "Market",
+      "time_in_force": "Day",
+      "trade_type": "Margin",
+      "conditions": "None",
+      "executions": [
+        {
+          "executed_at": "2026-11-13T09:36:08-05:00",
+          "shares": 500.0,
+          "price": 16.435,
+          "broker_net_amount": 8217.5
+        }
+      ]
+    }
+  ],
+  "excluded_tickers": [
+    "BETZ"
+  ]
+}
