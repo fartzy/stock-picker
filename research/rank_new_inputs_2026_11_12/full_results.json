@@ -1,0 +1,1314 @@
+{
+  "stage": "full",
+  "provisional": false,
+  "through": "2026-11-11",
+  "assumed_costs_bps": 0,
+  "coverage": {
+    "expected": 502000,
+    "completed": 502000,
+    "statuses": {
+      "ok": 478089,
+      "invalid_forecast": 6862,
+      "missing_context": 17049
+    },
+    "ready": true,
+    "populated_sessions": 251,
+    "start": "2025-11-12",
+    "end": "2026-11-11",
+    "tickers": 2000,
+    "sessions": 251
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "train_rows": 64790,
+      "train_start": "2025-12-03",
+      "train_end": "2026-01-27",
+      "training_tickers": {
+        "baseline": {
+          "top1": 0.018259309504867635,
+          "top5": 0.010396326633767071,
+          "top20": 0.004931288820367794,
+          "hit1": 0.62,
+          "hit5": 0.5519999999999999,
+          "hit20": 0.53,
+          "rank_ic": 0.036744559286506405,
+          "days": 50,
+          "rows": 88048,
+          "start": "2026-01-28",
+          "end": "2026-04-09"
+        },
+        "candidate": {
+          "top1": 0.016781783002231064,
+          "top5": 0.008723153261106916,
+          "top20": 0.006335035700139193,
+          "hit1": 0.6,
+          "hit5": 0.5640000000000001,
+          "hit20": 0.5329999999999999,
+          "rank_ic": 0.041105808810078255,
+          "days": 50,
+          "rows": 88048,
+          "start": "2026-01-28",
+          "end": "2026-04-09"
+        },
+        "paired_candidate_minus_baseline": {
+          "top1": {
+            "mean": -0.001477526502636561,
+            "ci95": [
+              -0.017872225471314326,
+              0.015622018961281873
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "top5": {
+            "mean": -0.0016731733726601558,
+            "ci95": [
+              -0.00869030009513279,
+              0.005500835664734015
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "top20": {
+            "mean": 0.0014037468797713996,
+            "ci95": [
+              -0.0009205878877960038,
+              0.004047884035631221
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "hit1": {
+            "mean": -0.02,
+            "ci95": [
+              -0.2128389653733834,
+              0.1702127659574468
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "hit5": {
+            "mean": 0.011999999999999997,
+            "ci95": [
+              -0.05000000000000001,
+              0.07547169811320754
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "hit20": {
+            "mean": 0.0030000000000000014,
+            "ci95": [
+              -0.03823685857321653,
+              0.03823685857321652
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "rank_ic": {
+            "mean": 0.004361249523571847,
+            "ci95": [
+              -0.002594326100760446,
+              0.01182728033114494
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          }
+        }
+      },
+      "holdout_tickers": {
+        "baseline": {
+          "top1": 0.009619538877695342,
+          "top5": 0.002345099115614478,
+          "top20": 0.001928619034063596,
+          "hit1": 0.6,
+          "hit5": 0.5320000000000001,
+          "hit20": 0.536,
+          "rank_ic": 0.04123965360089058,
+          "days": 50,
+          "rows": 9788,
+          "start": "2026-01-28",
+          "end": "2026-04-09"
+        },
+        "candidate": {
+          "top1": 0.013455091191486994,
+          "top5": 0.003879908963214826,
+          "top20": 0.0005166370883269934,
+          "hit1": 0.68,
+          "hit5": 0.5479999999999999,
+          "hit20": 0.526,
+          "rank_ic": 0.03938940132866671,
+          "days": 50,
+          "rows": 9788,
+          "start": "2026-01-28",
+          "end": "2026-04-09"
+        },
+        "paired_candidate_minus_baseline": {
+          "top1": {
+            "mean": 0.003835552313791649,
+            "ci95": [
+              -0.004000414517560942,
+              0.011401402429341245
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "top5": {
+            "mean": 0.001534809847600348,
+            "ci95": [
+              -0.0010816906318851624,
+              0.004137564098174986
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "top20": {
+            "mean": -0.001411981945736603,
+            "ci95": [
+              -0.00401735427387404,
+              0.0006421841232500698
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "hit1": {
+            "mean": 0.08,
+            "ci95": [
+              -0.019230769230769232,
+              0.19148936170212766
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "hit5": {
+            "mean": 0.016,
+            "ci95": [
+              -0.032670068027210876,
+              0.06666666666666668
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "hit20": {
+            "mean": -0.009999999999999998,
+            "ci95": [
+              -0.036543367346938777,
+              0.01836734693877551
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "rank_ic": {
+            "mean": -0.0018502522722238669,
+            "ci95": [
+              -0.016051598884227407,
+              0.01265003843684857
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          }
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "train_rows": 152838,
+      "train_start": "2025-12-03",
+      "train_end": "2026-04-09",
+      "training_tickers": {
+        "baseline": {
+          "top1": 0.04325947506076646,
+          "top5": 0.045017541493722175,
+          "top20": 0.013319936362427502,
+          "hit1": 0.54,
+          "hit5": 0.508,
+          "hit20": 0.5049999999999999,
+          "rank_ic": 0.00044244478548941896,
+          "days": 50,
+          "rows": 88818,
+          "start": "2026-04-10",
+          "end": "2026-06-22"
+        },
+        "candidate": {
+          "top1": 0.030831539827393437,
+          "top5": 0.030759884452756518,
+          "top20": 0.010834691837884082,
+          "hit1": 0.46,
+          "hit5": 0.5,
+          "hit20": 0.504,
+          "rank_ic": -0.00423374756436897,
+          "days": 50,
+          "rows": 88818,
+          "start": "2026-04-10",
+          "end": "2026-06-22"
+        },
+        "paired_candidate_minus_baseline": {
+          "top1": {
+            "mean": -0.012427935233373027,
+            "ci95": [
+              -0.06191680034082377,
+              0.0381531105826189
+            ],
+            "weeks": 12,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "top5": {
+            "mean": -0.01425765704096567,
+            "ci95": [
+              -0.026712466100797843,
+              -0.0028925109358386865
+            ],
+            "weeks": 12,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "top20": {
+            "mean": -0.0024852445245434176,
+            "ci95": [
+              -0.005662351613090234,
+              -7.849573793591952e-05
+            ],
+            "weeks": 12,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "hit1": {
+            "mean": -0.08,
+            "ci95": [
+              -0.20456002331002332,
+              0.041666666666666664
+            ],
+            "weeks": 12,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "hit5": {
+            "mean": -0.007999999999999993,
+            "ci95": [
+              -0.05000000000000001,
+              0.037508445945945906
+            ],
+            "weeks": 12,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "hit20": {
+            "mean": -0.001000000000000002,
+            "ci95": [
+              -0.0193570788530466,
+              0.01333333333333333
+            ],
+            "weeks": 12,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "rank_ic": {
+            "mean": -0.0046761923498583905,
+            "ci95": [
+              -0.01211682759842236,
+              0.002366122108125258
+            ],
+            "weeks": 12,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          }
+        }
+      },
+      "holdout_tickers": {
+        "baseline": {
+          "top1": -0.002952908900941928,
+          "top5": 0.0006925433702737177,
+          "top20": -0.0005548038861844533,
+          "hit1": 0.5,
+          "hit5": 0.5160000000000001,
+          "hit20": 0.49300000000000005,
+          "rank_ic": 0.018440832940137937,
+          "days": 50,
+          "rows": 9820,
+          "start": "2026-04-10",
+          "end": "2026-06-22"
+        },
+        "candidate": {
+          "top1": 0.0009991669581621207,
+          "top5": -0.0024571973621793012,
+          "top20": -0.0008929580805630318,
+          "hit1": 0.48,
+          "hit5": 0.48,
+          "hit20": 0.4800000000000001,
+          "rank_ic": 0.013943956135332523,
+          "days": 50,
+          "rows": 9820,
+          "start": "2026-04-10",
+          "end": "2026-06-22"
+        },
+        "paired_candidate_minus_baseline": {
+          "top1": {
+            "mean": 0.003952075859104048,
+            "ci95": [
+              -0.0037053600711047753,
+              0.012121609323970668
+            ],
+            "weeks": 12,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "top5": {
+            "mean": -0.003149740732453018,
+            "ci95": [
+              -0.005993001534989056,
+              -0.00047367847139104013
+            ],
+            "weeks": 12,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "top20": {
+            "mean": -0.00033815419437857824,
+            "ci95": [
+              -0.001789999466875555,
+              0.0007286160042710905
+            ],
+            "weeks": 12,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "hit1": {
+            "mean": -0.02,
+            "ci95": [
+              -0.11538461538461539,
+              0.09523809523809523
+            ],
+            "weeks": 12,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "hit5": {
+            "mean": -0.03600000000000001,
+            "ci95": [
+              -0.07826513213981244,
+              0.008705533596837886
+            ],
+            "weeks": 12,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "hit20": {
+            "mean": -0.013000000000000001,
+            "ci95": [
+              -0.03829972785749628,
+              0.009523809523809521
+            ],
+            "weeks": 12,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "rank_ic": {
+            "mean": -0.0044968768048054145,
+            "ci95": [
+              -0.016648223081801704,
+              0.006028480429372008
+            ],
+            "weeks": 12,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          }
+        }
+      }
+    },
+    {
+      "fold": 3,
+      "train_rows": 241656,
+      "train_start": "2025-12-03",
+      "train_end": "2026-06-22",
+      "training_tickers": {
+        "baseline": {
+          "top1": 0.012363404014736814,
+          "top5": 0.006527300997998754,
+          "top20": 8.987611747720817e-05,
+          "hit1": 0.64,
+          "hit5": 0.528,
+          "hit20": 0.47200000000000003,
+          "rank_ic": -0.004883215219867029,
+          "days": 50,
+          "rows": 89656,
+          "start": "2026-06-23",
+          "end": "2026-09-01"
+        },
+        "candidate": {
+          "top1": 0.01964902479205393,
+          "top5": 0.004647069730529075,
+          "top20": 0.0023088979344157694,
+          "hit1": 0.66,
+          "hit5": 0.52,
+          "hit20": 0.496,
+          "rank_ic": 0.002449684310329664,
+          "days": 50,
+          "rows": 89656,
+          "start": "2026-06-23",
+          "end": "2026-09-01"
+        },
+        "paired_candidate_minus_baseline": {
+          "top1": {
+            "mean": 0.007285620777317119,
+            "ci95": [
+              -0.0031508652844008155,
+              0.021543134381523086
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "top5": {
+            "mean": -0.0018802312674696812,
+            "ci95": [
+              -0.006562462936280166,
+              0.0021152055210600924
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "top20": {
+            "mean": 0.0022190218169385605,
+            "ci95": [
+              9.537565602274638e-05,
+              0.0038608438837740475
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "hit1": {
+            "mean": 0.02,
+            "ci95": [
+              -0.044444444444444446,
+              0.08163265306122448
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "hit5": {
+            "mean": -0.008000000000000009,
+            "ci95": [
+              -0.05217391304347828,
+              0.033333333333333326
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "hit20": {
+            "mean": 0.024000000000000004,
+            "ci95": [
+              -0.0036380471380471325,
+              0.04898010204081631
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "rank_ic": {
+            "mean": 0.007332899530196688,
+            "ci95": [
+              0.0015683295487098883,
+              0.016138390556564748
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          }
+        }
+      },
+      "holdout_tickers": {
+        "baseline": {
+          "top1": 0.0036939829424493527,
+          "top5": -0.001642910327595249,
+          "top20": -0.0015882709586861226,
+          "hit1": 0.58,
+          "hit5": 0.44800000000000006,
+          "hit20": 0.45400000000000007,
+          "rank_ic": 0.004453554398245379,
+          "days": 50,
+          "rows": 9940,
+          "start": "2026-06-23",
+          "end": "2026-09-01"
+        },
+        "candidate": {
+          "top1": 0.0022666109779357134,
+          "top5": -0.0007141991966919584,
+          "top20": -0.0005412738911814198,
+          "hit1": 0.48,
+          "hit5": 0.45600000000000007,
+          "hit20": 0.48499999999999993,
+          "rank_ic": 0.010440739249262214,
+          "days": 50,
+          "rows": 9940,
+          "start": "2026-06-23",
+          "end": "2026-09-01"
+        },
+        "paired_candidate_minus_baseline": {
+          "top1": {
+            "mean": -0.00142737196451364,
+            "ci95": [
+              -0.012147338480980437,
+              0.008662168761119811
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "top5": {
+            "mean": 0.0009287111309032905,
+            "ci95": [
+              -0.0021454079544244373,
+              0.0038066517118655954
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "top20": {
+            "mean": 0.0010469970675047032,
+            "ci95": [
+              -0.00048318040243379516,
+              0.00282744964244777
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "hit1": {
+            "mean": -0.1,
+            "ci95": [
+              -0.2549019607843137,
+              0.020833333333333332
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "hit5": {
+            "mean": 0.007999999999999997,
+            "ci95": [
+              -0.05185555555555556,
+              0.05106630380999504
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "hit20": {
+            "mean": 0.031,
+            "ci95": [
+              0.012037037037037039,
+              0.05681818181818181
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "rank_ic": {
+            "mean": 0.005987184851016834,
+            "ci95": [
+              -0.004628652561128878,
+              0.01601774678651254
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          }
+        }
+      }
+    },
+    {
+      "fold": 4,
+      "train_rows": 331312,
+      "train_start": "2025-12-03",
+      "train_end": "2026-09-01",
+      "training_tickers": {
+        "baseline": {
+          "top1": 0.019097000965417655,
+          "top5": 0.002618212347846477,
+          "top20": 0.0004585922481229467,
+          "hit1": 0.62,
+          "hit5": 0.496,
+          "hit20": 0.491,
+          "rank_ic": 0.015348167933233032,
+          "days": 50,
+          "rows": 89633,
+          "start": "2026-09-02",
+          "end": "2026-11-11"
+        },
+        "candidate": {
+          "top1": 0.024079419377559988,
+          "top5": 0.004682087678718151,
+          "top20": 0.00045645748833137275,
+          "hit1": 0.64,
+          "hit5": 0.504,
+          "hit20": 0.479,
+          "rank_ic": 0.013362428324951953,
+          "days": 50,
+          "rows": 89633,
+          "start": "2026-09-02",
+          "end": "2026-11-11"
+        },
+        "paired_candidate_minus_baseline": {
+          "top1": {
+            "mean": 0.004982418412142333,
+            "ci95": [
+              -0.006312322266306367,
+              0.015976690321507434
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "top5": {
+            "mean": 0.002063875330871673,
+            "ci95": [
+              -0.005785010967949324,
+              0.008936680954392628
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "top20": {
+            "mean": -2.1347597915735707e-06,
+            "ci95": [
+              -0.0018830549559483878,
+              0.0015697374496321428
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "hit1": {
+            "mean": 0.02,
+            "ci95": [
+              -0.09615384615384616,
+              0.14814814814814814
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "hit5": {
+            "mean": 0.008000000000000002,
+            "ci95": [
+              -0.04889115646258502,
+              0.0653061224489796
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "hit20": {
+            "mean": -0.012000000000000004,
+            "ci95": [
+              -0.05306802721088436,
+              0.025
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "rank_ic": {
+            "mean": -0.00198573960828108,
+            "ci95": [
+              -0.018091468418417776,
+              0.012242780800848913
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          }
+        }
+      },
+      "holdout_tickers": {
+        "baseline": {
+          "top1": -0.0024237331850702815,
+          "top5": -0.0007719360913130829,
+          "top20": 0.0010094984229498932,
+          "hit1": 0.5,
+          "hit5": 0.52,
+          "hit20": 0.515,
+          "rank_ic": 0.03953175585152463,
+          "days": 50,
+          "rows": 9992,
+          "start": "2026-09-02",
+          "end": "2026-11-11"
+        },
+        "candidate": {
+          "top1": -0.006660377842976141,
+          "top5": -0.0008471060980759522,
+          "top20": 0.00011771651523303611,
+          "hit1": 0.48,
+          "hit5": 0.508,
+          "hit20": 0.514,
+          "rank_ic": 0.04135439745191559,
+          "days": 50,
+          "rows": 9992,
+          "start": "2026-09-02",
+          "end": "2026-11-11"
+        },
+        "paired_candidate_minus_baseline": {
+          "top1": {
+            "mean": -0.0042366446579058595,
+            "ci95": [
+              -0.014221870221296113,
+              0.0035297823965461236
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "top5": {
+            "mean": -7.517000676286898e-05,
+            "ci95": [
+              -0.0035625251627456386,
+              0.0029923779994781696
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "top20": {
+            "mean": -0.0008917819077168572,
+            "ci95": [
+              -0.002257282078773841,
+              0.0003774085389251684
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "hit1": {
+            "mean": -0.02,
+            "ci95": [
+              -0.11764705882352941,
+              0.06
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "hit5": {
+            "mean": -0.011999999999999993,
+            "ci95": [
+              -0.06941776710684273,
+              0.04528301886792453
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "hit20": {
+            "mean": -0.0009999999999999976,
+            "ci95": [
+              -0.020005319148936173,
+              0.016666666666666666
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          },
+          "rank_ic": {
+            "mean": 0.0018226416003909495,
+            "ci95": [
+              -0.014955905800941059,
+              0.019206310669729377
+            ],
+            "weeks": 11,
+            "days": 50,
+            "cost_roundtrip_bps": 0,
+            "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+            "pointwise_exploratory": true
+          }
+        }
+      }
+    }
+  ],
+  "new_feature_gains_by_fold": [
+    {
+      "seq2_open3_count": 98.55925941467285,
+      "seq2_open3_std": 262.01913833618164,
+      "seq2_open3_age": 195.0623016357422,
+      "seq2_open3_shrunk_mean": 15.431500434875488,
+      "seq2_open3_recent_mean": 109.66519737243652,
+      "seq3_open3_count": 62.3027982711792,
+      "seq3_open3_std": 247.94917011260986,
+      "seq3_open3_age": 74.22650146484375,
+      "seq3_open3_shrunk_mean": 251.69210243225098,
+      "seq3_open3_recent_mean": 292.4072017669678,
+      "seq4_open3_count": 57.81588935852051,
+      "seq4_open3_std": 325.30893325805664,
+      "seq4_open3_age": 212.6355037689209,
+      "seq4_open3_shrunk_mean": 137.05799865722656,
+      "seq4_open3_recent_mean": 113.92080116271973,
+      "kronos_close": 232.0870018005371,
+      "kronos_high": 470.19909954071045,
+      "kronos_low": 688.9223031997681,
+      "kronos_range": 370.76419830322266,
+      "svr_oof_pred": 340.4773941040039,
+      "svc_direction_margin": 202.83390045166016,
+      "svc_gate_margin": 806.5466918945312,
+      "svc_down_gate_margin": 905.1750040054321,
+      "svc_strong_up_margin": 1516.388789176941,
+      "svc_top_quintile_margin": 664.783501625061,
+      "svc_bottom_quintile_margin": 1256.2451076507568
+    },
+    {
+      "seq2_open3_count": 160.07480239868164,
+      "seq2_open3_std": 234.53650093078613,
+      "seq2_open3_age": 89.93900299072266,
+      "seq2_open3_shrunk_mean": 270.9422025680542,
+      "seq2_open3_recent_mean": 124.13239860534668,
+      "seq3_open3_count": 146.11140060424805,
+      "seq3_open3_std": 195.5393009185791,
+      "seq3_open3_age": 35.82539939880371,
+      "seq3_open3_shrunk_mean": 38.337100982666016,
+      "seq3_open3_recent_mean": 60.23389911651611,
+      "seq4_open3_count": 128.9064998626709,
+      "seq4_open3_std": 134.5521993637085,
+      "seq4_open3_age": 42.99728059768677,
+      "seq4_open3_shrunk_mean": 73.6172981262207,
+      "seq4_open3_recent_mean": 253.41369819641113,
+      "kronos_close": 462.2470989227295,
+      "kronos_high": 1585.098705291748,
+      "kronos_low": 213.47140312194824,
+      "kronos_range": 448.1295986175537,
+      "svr_oof_pred": 644.3813018798828,
+      "svc_direction_margin": 823.1298027038574,
+      "svc_gate_margin": 589.5208988189697,
+      "svc_down_gate_margin": 649.5295972824097,
+      "svc_strong_up_margin": 715.3883972167969,
+      "svc_top_quintile_margin": 644.4423007965088,
+      "svc_bottom_quintile_margin": 895.8970069885254
+    },
+    {
+      "seq2_open3_count": 206.78339958190918,
+      "seq2_open3_std": 287.57520294189453,
+      "seq2_open3_age": 202.17570114135742,
+      "seq2_open3_shrunk_mean": 191.04900360107422,
+      "seq2_open3_recent_mean": 213.10229873657227,
+      "seq3_open3_count": 102.03970146179199,
+      "seq3_open3_std": 310.45579385757446,
+      "seq3_open3_age": 22.374099731445312,
+      "seq3_open3_shrunk_mean": 126.9020004272461,
+      "seq3_open3_recent_mean": 68.88050079345703,
+      "seq4_open3_count": 26.705900192260742,
+      "seq4_open3_std": 112.39389991760254,
+      "seq4_open3_age": 50.20489978790283,
+      "seq4_open3_shrunk_mean": 111.4656982421875,
+      "seq4_open3_recent_mean": 16.887800216674805,
+      "kronos_close": 528.6253929138184,
+      "kronos_high": 802.811201095581,
+      "kronos_low": 332.7031059265137,
+      "kronos_range": 470.0132942199707,
+      "svr_oof_pred": 452.8686442375183,
+      "svc_direction_margin": 774.2171001434326,
+      "svc_gate_margin": 1958.1473512649536,
+      "svc_down_gate_margin": 1097.3896026611328,
+      "svc_strong_up_margin": 886.2963962554932,
+      "svc_top_quintile_margin": 1325.191110610962,
+      "svc_bottom_quintile_margin": 1704.3038997650146
+    },
+    {
+      "seq2_open3_count": 186.9311008453369,
+      "seq2_open3_std": 614.8661069869995,
+      "seq2_open3_age": 44.15760040283203,
+      "seq2_open3_shrunk_mean": 0.0,
+      "seq2_open3_recent_mean": 109.8910026550293,
+      "seq3_open3_count": 125.35350227355957,
+      "seq3_open3_std": 97.34629821777344,
+      "seq3_open3_age": 124.47050094604492,
+      "seq3_open3_shrunk_mean": 273.92609786987305,
+      "seq3_open3_recent_mean": 133.10987949371338,
+      "seq4_open3_count": 80.51659965515137,
+      "seq4_open3_std": 265.9234027862549,
+      "seq4_open3_age": 170.88119888305664,
+      "seq4_open3_shrunk_mean": 404.4482021331787,
+      "seq4_open3_recent_mean": 172.92509841918945,
+      "kronos_close": 361.2798910140991,
+      "kronos_high": 726.0508995056152,
+      "kronos_low": 552.2563037872314,
+      "kronos_range": 308.9218044281006,
+      "svr_oof_pred": 1103.9349002838135,
+      "svc_direction_margin": 1033.4216918945312,
+      "svc_gate_margin": 2221.243101119995,
+      "svc_down_gate_margin": 1100.416986465454,
+      "svc_strong_up_margin": 915.7060928344727,
+      "svc_top_quintile_margin": 1128.4413051605225,
+      "svc_bottom_quintile_margin": 1085.226993560791
+    }
+  ],
+  "kronos_finite_rows": 476207,
+  "panel_rows": 492939,
+  "panel_sessions": 250,
+  "panel_start": "2025-11-13",
+  "panel_end": "2026-11-11",
+  "retained_sessions_without_eligible_rows": [
+    "2025-11-12"
+  ],
+  "panel_sha256": "96a1cef4cd2689887e8f22e9f0882b1dd90654231626187c9459b7bb6284d152",
+  "protocol_sha256": "3596088e06e9d43b71371390d050a7b30ab8acf670684adc3c0538b83c5be8cb",
+  "final_head_rows": 420945,
+  "final_svm_rows": 443649,
+  "status": "retrospective isolated research; no live model change; no family ablation claim",
+  "training_tickers": {
+    "baseline": {
+      "top1": 0.02324479738644714,
+      "top5": 0.01613984536833362,
+      "top20": 0.0046999233870988625,
+      "hit1": 0.605,
+      "hit5": 0.5209999999999999,
+      "hit20": 0.49950000000000006,
+      "rank_ic": 0.011912989196340455,
+      "days": 200,
+      "rows": 356155,
+      "start": "2026-01-28",
+      "end": "2026-11-11"
+    },
+    "candidate": {
+      "top1": 0.022835441749809605,
+      "top5": 0.012203048780777664,
+      "top20": 0.004983770740192605,
+      "hit1": 0.59,
+      "hit5": 0.522,
+      "hit20": 0.503,
+      "rank_ic": 0.013171043470247723,
+      "days": 200,
+      "rows": 356155,
+      "start": "2026-01-28",
+      "end": "2026-11-11"
+    },
+    "paired_candidate_minus_baseline": {
+      "top1": {
+        "mean": -0.0004093556366375345,
+        "ci95": [
+          -0.014703671382511331,
+          0.013976550718228732
+        ],
+        "weeks": 42,
+        "days": 200,
+        "cost_roundtrip_bps": 0,
+        "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+        "pointwise_exploratory": true
+      },
+      "top5": {
+        "mean": -0.003936796587555958,
+        "ci95": [
+          -0.008667875283543106,
+          0.00034363148565529506
+        ],
+        "weeks": 42,
+        "days": 200,
+        "cost_roundtrip_bps": 0,
+        "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+        "pointwise_exploratory": true
+      },
+      "top20": {
+        "mean": 0.00028384735309374234,
+        "ci95": [
+          -0.0010680913102125594,
+          0.0015153433335738204
+        ],
+        "weeks": 42,
+        "days": 200,
+        "cost_roundtrip_bps": 0,
+        "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+        "pointwise_exploratory": true
+      },
+      "hit1": {
+        "mean": -0.015,
+        "ci95": [
+          -0.0854379219328968,
+          0.05473320895522384
+        ],
+        "weeks": 42,
+        "days": 200,
+        "cost_roundtrip_bps": 0,
+        "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+        "pointwise_exploratory": true
+      },
+      "hit5": {
+        "mean": 0.0009999999999999976,
+        "ci95": [
+          -0.026264597191426455,
+          0.028140703517587937
+        ],
+        "weeks": 42,
+        "days": 200,
+        "cost_roundtrip_bps": 0,
+        "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+        "pointwise_exploratory": true
+      },
+      "hit20": {
+        "mean": 0.003500000000000001,
+        "ci95": [
+          -0.013528211622344168,
+          0.018815069006900668
+        ],
+        "weeks": 42,
+        "days": 200,
+        "cost_roundtrip_bps": 0,
+        "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+        "pointwise_exploratory": true
+      },
+      "rank_ic": {
+        "mean": 0.0012580542739072664,
+        "ci95": [
+          -0.0039129422964186925,
+          0.00627946235005063
+        ],
+        "weeks": 42,
+        "days": 200,
+        "cost_roundtrip_bps": 0,
+        "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+        "pointwise_exploratory": true
+      }
+    }
+  },
+  "holdout_tickers": {
+    "baseline": {
+      "top1": 0.0019842199335331216,
+      "top5": 0.00015569901674496596,
+      "top20": 0.00019876065303572817,
+      "hit1": 0.545,
+      "hit5": 0.504,
+      "hit20": 0.49950000000000006,
+      "rank_ic": 0.02591644919769963,
+      "days": 200,
+      "rows": 39540,
+      "start": "2026-01-28",
+      "end": "2026-11-11"
+    },
+    "candidate": {
+      "top1": 0.0025151228211521713,
+      "top5": -3.464842343309654e-05,
+      "top20": -0.00019996959204610518,
+      "hit1": 0.53,
+      "hit5": 0.498,
+      "hit20": 0.50125,
+      "rank_ic": 0.026282123541294257,
+      "days": 200,
+      "rows": 39540,
+      "start": "2026-01-28",
+      "end": "2026-11-11"
+    },
+    "paired_candidate_minus_baseline": {
+      "top1": {
+        "mean": 0.0005309028876190495,
+        "ci95": [
+          -0.003942185289772071,
+          0.004889132767763028
+        ],
+        "weeks": 42,
+        "days": 200,
+        "cost_roundtrip_bps": 0,
+        "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+        "pointwise_exploratory": true
+      },
+      "top5": {
+        "mean": -0.00019034744017806213,
+        "ci95": [
+          -0.0018189349704911587,
+          0.0014194942857991017
+        ],
+        "weeks": 42,
+        "days": 200,
+        "cost_roundtrip_bps": 0,
+        "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+        "pointwise_exploratory": true
+      },
+      "top20": {
+        "mean": -0.00039873024508183376,
+        "ci95": [
+          -0.0012797027737665838,
+          0.0004318167248865892
+        ],
+        "weeks": 42,
+        "days": 200,
+        "cost_roundtrip_bps": 0,
+        "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+        "pointwise_exploratory": true
+      },
+      "hit1": {
+        "mean": -0.015,
+        "ci95": [
+          -0.07537688442211055,
+          0.04081632653061224
+        ],
+        "weeks": 42,
+        "days": 200,
+        "cost_roundtrip_bps": 0,
+        "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+        "pointwise_exploratory": true
+      },
+      "hit5": {
+        "mean": -0.005999999999999998,
+        "ci95": [
+          -0.03147609551434788,
+          0.020840138190954736
+        ],
+        "weeks": 42,
+        "days": 200,
+        "cost_roundtrip_bps": 0,
+        "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+        "pointwise_exploratory": true
+      },
+      "hit20": {
+        "mean": 0.0017500000000000016,
+        "ci95": [
+          -0.010102197719771978,
+          0.013200934877432832
+        ],
+        "weeks": 42,
+        "days": 200,
+        "cost_roundtrip_bps": 0,
+        "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+        "pointwise_exploratory": true
+      },
+      "rank_ic": {
+        "mean": 0.00036567434359462467,
+        "ci95": [
+          -0.00670899244565239,
+          0.0075123956350081934
+        ],
+        "weeks": 42,
+        "days": 200,
+        "cost_roundtrip_bps": 0,
+        "date_weighting": "all matched dates, including cash days; undefined IC pairs omitted",
+        "pointwise_exploratory": true
+      }
+    }
+  }
+}
